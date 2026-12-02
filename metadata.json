@@ -1,0 +1,6 @@
+{
+  "name": "SIMBMD - Data Aset KIB A s/d F",
+  "description": "Sistem Informasi Inventaris Barang Milik Daerah format resmi Permendagri (KIB A sampai KIB F) dengan Master Kode Permendagri 108/2016, Ekspor Excel/PDF, dan Kartu Inventaris Barcode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
